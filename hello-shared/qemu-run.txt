@@ -1,0 +1,5 @@
+Emulated ARM64 run using QEMU
+Command: qemu-aarch64-static -L /usr/aarch64-linux-gnu ./hello
+Output:
+Hello from a shared library!
+Exit status: 0

@@ -1,0 +1,9 @@
+# Run from the repository root, with the AArch64 toolchain on PATH.
+cd hello-shared
+make clean
+make CROSS_COMPILE=aarch64-linux-gnu-
+file hello libmessage.so
+aarch64-linux-gnu-readelf -d hello
+aarch64-linux-gnu-readelf -d libmessage.so
+aarch64-linux-gnu-readelf --dyn-syms --wide hello
+aarch64-linux-gnu-readelf --dyn-syms --wide libmessage.so
